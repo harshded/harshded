@@ -3,17 +3,16 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=harshded&label=Profile%20views&color=0e75b6&style=flat" alt="harshded" /> </p>
 
-- 🔭 I’m currently working on **Quantitative Analysis**
+-  I’m currently working on **Quantitative Analysis**
 
-- 🌱 I’m currently Pursuing **MBA in Business Analytics**
+-  I’m currently Pursuing **MBA in Business Analytics**
 
-- 👨‍💻 All of my projects are available at [https://harshded.github.io/Harshad-Portfolio/](https://harshded.github.io/Harshad-Portfolio/)
+-  All of my projects are available at [https://harshded.github.io/Harshad-Portfolio/](https://harshded.github.io/Harshad-Portfolio/)
 
-- 💬 Ask me about **Python, PHP, SQL Etc.**
+-  Ask me about **Python, PHP, SQL Etc.**
 
-- 📫 How to reach me **harshad.malgonde@gmail.com**
+-  How to reach me **harshad.malgonde@gmail.com**
 
-- ⚡ Fun fact **I love capturing memories 📷**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
