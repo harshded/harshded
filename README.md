@@ -9,8 +9,6 @@
 
 -  All of my projects are available at [https://harshded.github.io/Harshad-Portfolio/](https://harshded.github.io/Harshad-Portfolio/)
 
--  Ask me about **Python, PHP, SQL Etc.**
-
 -  How to reach me **harshad.malgonde@gmail.com**
 
 
