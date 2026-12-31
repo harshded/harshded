@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Decorative wave footer">
+  <defs>
+    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="50%" stop-color="#0E4A6B" />
+      <stop offset="100%" stop-color="#0B1220" />
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="0" y="0" width="1200" height="72" rx="12" ry="12" />
+    </clipPath>
+    <style>
+      .wave-f {
+        animation: driftFooter 8s ease-in-out infinite alternate;
+      }
+      @keyframes driftFooter {
+        from { transform: translateX(0px); }
+        to { transform: translateX(-35px); }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#footerClip)">
+    <rect width="1200" height="72" fill="url(#footerBg)" />
+    <path class="wave-f" d="M-40,26 C200,62 420,4 700,36 C930,62 1100,12 1260,34 L1260,0 L-40,0 Z" fill="#FFFFFF" fill-opacity="0.12" />
+  </g>
+</svg>

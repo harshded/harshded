@@ -1,19 +1,23 @@
 <div align="center">
 
-<!-- Animated Wave Hero Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0E7490,100:0EA5E9&height=190&section=header&text=Harshad%20Malgonde&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Business%20Analyst%20%C2%B7%20Financial%20%26%20Quantitative%20Analytics%20%C2%B7%20BI%20Engineering&descSize=16&descAlignY=62&animation=fadeIn" alt="Harshad Malgonde Header Banner" />
+<!-- Self-Hosted Animated SVG Hero Banner (zero third-party downtime) -->
+<img width="100%" src="./assets/header-banner.svg" alt="Harshad Malgonde — Business Analyst, Financial & Quantitative Analytics, BI Engineering" />
+
+<br/>
 
 <!-- Animated Role Tagline -->
 <a href="https://harshded.github.io/Harshad-Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&repeat=true&width=760&height=38&lines=Business+Analytics+%C2%B7+Financial+Analytics;Business+Intelligence+%C2%B7+Applied+Machine+Learning;Turning+data+into+decision-ready+products" alt="Animated role tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&repeat=true&width=760&height=36&lines=Business+Analytics+%C2%B7+Financial+Analytics;Business+Intelligence+%C2%B7+Applied+Machine+Learning;Turning+data+into+decision-ready+products" alt="Animated role tagline" />
 </a>
 
 *MBA in Business Analytics — MIT World Peace University, Pune*
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://harshded.github.io/Harshad-Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshad-malgonde)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harshad.malgonde@gmail.com)
-[![X](https://img.shields.io/badge/X-@harshded-111827?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/harshded)
+<p align="center">
+  <a href="https://harshded.github.io/Harshad-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/harshad-malgonde"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:harshad.malgonde@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://twitter.com/harshded"><img src="https://img.shields.io/badge/X-@harshded-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+</p>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=harshded&label=Profile%20views&color=0EA5E9&style=flat-square)
 
@@ -96,7 +100,7 @@ A quick visual snapshot of flagship dashboards and quantitative models—click a
       <br/>
       <b>Enterprise Telecom BI &amp; Power BI Custom Visuals</b><br/>
       <sub>Star-schema telecom penetration dashboard redesign + <b>3 standalone TypeScript &amp; D3.js v7</b> custom visuals.</sub><br/><br/>
-      <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="https://img.shields.io/badge/Live_Showcase-Open-2563EB?style=flat-square&logo=githubpages&logoColor=white" alt="Live Showcase"/></a>
+      <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="https://img.shields.io/badge/Showcase-Open-2563EB?style=flat-square&logo=githubpages&logoColor=white" alt="Live Showcase"/></a>
       <a href="https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
     </td>
   </tr>
@@ -128,7 +132,7 @@ Every project opens as an interactive browser demo alongside its clean source re
 | Project | What It Demonstrates | Links |
 |---|---|---|
 | **[PMPML Smart Fleet Analytics — AWS + Power BI](https://github.com/harshded/PMPML-Smart-Fleet-Analytics)** | Four-layer AWS pipeline (`EC2 → S3 → SQS → Lambda → Glue → Athena → RDS`) processing `13.9M` simulated bus GPS records (`42 GB` Parquet), with Athena Haversine geospatial joins. | [![Live demo](https://img.shields.io/badge/Live_Demo-0F766E?style=flat-square)](https://pmpml-smart-fleet-analytics.streamlit.app/) |
-| **[Enterprise Telecom BI & Power BI Custom Visuals](https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI)** | Star-schema telecom penetration dashboard redesign and 3 standalone **TypeScript + D3.js v7** custom visuals: Bullet Chart, Multi-Mode Date Slicer and Toggle Button Slicer. | [![Live showcase](https://img.shields.io/badge/Live_Showcase-2563EB?style=flat-square)](https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI) |
+| **[Enterprise Telecom BI & Power BI Custom Visuals](https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI)** | Star-schema telecom penetration dashboard redesign and 3 standalone **TypeScript + D3.js v7** custom visuals: Bullet Chart, Multi-Mode Date Slicer and Toggle Button Slicer. | [![Live showcase](https://img.shields.io/badge/Showcase-2563EB?style=flat-square)](https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI) |
 | **[Retail Executive Scorecard — Power BI](https://github.com/harshded/Retail-Executive-Scorecard-Power-BI-Suite)** | Three-page star-schema retail BI suite (`ITEM_CCTR_MNTH_SLS` + 8 dimensions), tracking `$37.42M` regional revenue, supplier margins and dynamic KPI switching. | [![Live demo](https://img.shields.io/badge/Live_Demo-0F766E?style=flat-square)](https://retail-executive-scorecard-power-bi-suite.streamlit.app/) |
 
 </details>
@@ -166,8 +170,8 @@ Every project opens as an interactive browser demo alongside its clean source re
   <tr>
     <td width="50%" valign="top">
       <strong>Business Intelligence &amp; Spreadsheets</strong><br/><br/>
-      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827" alt="Power BI"/>
-      <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square" alt="Power BI"/>
+      <img src="https://img.shields.io/badge/Excel-217346?style=flat-square" alt="Excel"/>
       <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"/><br/><br/>
       DAX · Power Query · Star Schema · <code>pbiviz</code> · Solver · <code>SUMIFS</code> · <code>INDEX/MATCH</code> · OOXML automation
     </td>
@@ -176,14 +180,14 @@ Every project opens as an interactive browser demo alongside its clean source re
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
       <img src="https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white" alt="R"/>
       <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/><br/><br/>
+      <img src="https://img.shields.io/badge/TS-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/><br/><br/>
       pandas · NumPy · SciPy · scikit-learn · Matplotlib · Seaborn · Plotly · Streamlit · pytest · dplyr · ggplot2 · caret · forecast · D3.js v7
     </td>
   </tr>
   <tr>
     <td colspan="2">
       <strong>Cloud &amp; Engineering</strong><br/><br/>
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS"/>
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=icloud&logoColor=FF9900" alt="AWS"/>
       <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
       <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
@@ -195,13 +199,13 @@ Every project opens as an interactive browser demo alongside its clean source re
 
 ---
 
-## 📈 GitHub Activity
+## 📊 Portfolio Highlights at a Glance
 
 <div align="center">
-  <img height="158" src="https://github-readme-stats.vercel.app/api?username=harshded&show_icons=true&hide_border=true&bg_color=00000000&title_color=0EA5E9&icon_color=14B8A6&text_color=64748B&rank_icon=github" alt="GitHub statistics for Harshad" />
-  <img height="158" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshded&layout=compact&hide_border=true&bg_color=00000000&title_color=0EA5E9&text_color=64748B" alt="Most-used languages" />
-  <br/>
-  <img height="150" src="https://streak-stats.demolab.com?user=harshded&hide_border=true&background=00000000&ring=0EA5E9&fire=14B8A6&currStreakLabel=0EA5E9&sideLabels=64748B&dates=64748B&currStreakNum=0EA5E9&sideNums=64748B" alt="GitHub Streak Stats" />
+  <img src="https://img.shields.io/badge/Live_Interactive_Apps-14-0F766E?style=for-the-badge" alt="14 Live Interactive Apps" />
+  <img src="https://img.shields.io/badge/Excel_MIS_Workflows-7_Templates-217346?style=for-the-badge" alt="7 Excel MIS Workflows" />
+  <img src="https://img.shields.io/badge/Power_BI_Custom_Visuals-3_in_D3.js_v7-0EA5E9?style=for-the-badge" alt="3 Power BI Custom Visuals" />
+  <img src="https://img.shields.io/badge/Automated_Tests-pytest_Verified-1D4ED8?style=for-the-badge" alt="pytest Verified" />
 </div>
 
 ---
@@ -216,6 +220,8 @@ Open to **Business Analyst, Data Analyst, BI Developer, and Financial Analytics*
 
 <sub>Thanks for visiting — feel free to explore the demos and repositories. ✨</sub>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:0E7490,100:0F172A&height=95&section=footer" alt="Footer Wave" />
+<br/>
+
+<img width="100%" src="./assets/footer-banner.svg" alt="Footer Wave" />
 
 </div>
