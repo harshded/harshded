@@ -1,4 +1,4 @@
-name: Update profile city and fish
+name: Update 3D Contribution City
 
 on:
   schedule:
@@ -8,7 +8,6 @@ on:
     paths:
       - ".github/workflows/profile.yml"
       - "scripts/city.py"
-      - "scripts/fish.py"
 
 permissions:
   contents: write
@@ -24,14 +23,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate Light & Dark Fish Tank
-        run: python3 scripts/fish.py ${{ github.repository_owner }}
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Commit updated activity SVGs
+      - name: Commit updated 3D Contribution City
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git diff --cached --quiet || (git commit -m "Update profile city and fish" && git push)
+          git add profile/city-3d-*.svg
+          git diff --cached --quiet || (git commit -m "Update 3D Contribution City" && git push)
