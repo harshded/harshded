@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-      <img src="assets/hero-light.svg" width="100%" alt="Harshad Malgonde. Business Analyst, Financial and Quantitative Analytics, BI Engineering. Open to analyst roles and learning opportunities, anywhere.">
+      <img src="assets/hero-light.svg" width="100%" alt="Harshad Malgonde. Business Analytics, Financial and Quantitative Analytics, Power BI Engineering. Open to analyst roles and learning opportunities, anywhere.">
     </picture>
   </a>
 </p>
@@ -12,7 +12,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
-    <img src="assets/about-light.svg" width="100%" alt="I turn messy business and financial data into decisions people can act on. 5 days early telecom Power BI redesign, 7 Excel MIS workflows, 3 TypeScript D3.js v7 custom visuals.">
+    <img src="assets/about-light.svg" width="100%" alt="I turn complex data into decisions people can act on. 5 days early telecom Power BI redesign, 7 MIS suites, 3 custom TypeScript D3.js v7 visuals.">
   </picture>
 </p>
 
@@ -22,17 +22,11 @@
   <a href="mailto:harshad.malgonde@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg"><img src="assets/link-email-light.svg" width="32%" alt="Email"></picture></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-work-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-work-light.svg">
-    <img src="assets/header-work-light.svg" width="100%" alt="Featured Work">
-  </picture>
-</p>
+### Featured Work
 
 <p align="center">
-  <a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"><img src="assets/project-1-light.svg" width="49%" alt="Quantitative Finance Suite — Frontier, WACC and DCF"></picture></a>
-  <a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"><img src="assets/project-2-light.svg" width="49%" alt="MOFSL vs. Geojit Financial Benchmarking"></picture></a>
+  <a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"><img src="assets/project-1-light.svg" width="49%" alt="Quant Finance Suite"></picture></a>
+  <a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"><img src="assets/project-2-light.svg" width="49%" alt="MOFSL vs. Geojit Benchmarking"></picture></a>
 </p>
 
 <p align="center">
@@ -43,24 +37,18 @@
 </p>
 
 <p align="center">
-  <a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"><img src="assets/project-3-light.svg" width="49%" alt="PMPML Smart Fleet Analytics — AWS and Power BI"></picture></a>
-  <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg"><img src="assets/project-4-light.svg" width="49%" alt="Enterprise Telecom BI and Power BI Custom Visuals"></picture></a>
+  <a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"><img src="assets/project-3-light.svg" width="49%" alt="Smart Fleet Analytics"></picture></a>
+  <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg"><img src="assets/project-4-light.svg" width="49%" alt="Telecom BI and Custom Visuals"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/harshded/PMPML-Smart-Fleet-Analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-repo-light.svg"><img src="assets/btn-repo-light.svg" width="24%" alt="PMPML Smart Fleet repository"></picture></a>
-  <a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.svg"><img src="assets/btn-site-light.svg" width="24%" alt="PMPML Smart Fleet live site"></picture></a>
+  <a href="https://github.com/harshded/PMPML-Smart-Fleet-Analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-repo-light.svg"><img src="assets/btn-repo-light.svg" width="24%" alt="Smart Fleet Analytics repository"></picture></a>
+  <a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.svg"><img src="assets/btn-site-light.svg" width="24%" alt="Smart Fleet Analytics live site"></picture></a>
   <a href="https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-repo-light.svg"><img src="assets/btn-repo-light.svg" width="24%" alt="Telecom BI and Custom Visuals repository"></picture></a>
-  <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.svg"><img src="assets/btn-site-light.svg" width="24%" alt="Telecom BI and Custom Visuals live showcase"></picture></a>
+  <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.svg"><img src="assets/btn-site-light.svg" width="24%" alt="Telecom BI and Custom Visuals live site"></picture></a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-tools-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-tools-light.svg">
-    <img src="assets/header-tools-light.svg" width="100%" alt="Tools and Technologies">
-  </picture>
-</p>
+### Tools
 
 <p align="center">
   <picture>
@@ -70,13 +58,7 @@
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-activity-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-activity-light.svg">
-    <img src="assets/header-activity-light.svg" width="100%" alt="GitHub Activity">
-  </picture>
-</p>
+### Activity
 
 <p align="center">
   <picture>
@@ -95,7 +77,7 @@
 </p>
 
 <details>
-<summary><b>Experience, engineering standard &amp; full 14-project directory</b></summary>
+<summary><b>Experience &amp; all 14 live interactive projects</b></summary>
 <br>
 
 ### Experience &amp; How I Work
@@ -106,7 +88,7 @@
 
 ---
 
-### All 14 Live Interactive Projects
+### All 14 Live Projects
 
 #### Financial Analytics &amp; Wealth Operations (4)
 
@@ -147,9 +129,9 @@
 <p align="center">
   <a href="mailto:harshad.malgonde@gmail.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-      <img src="assets/footer-light.svg" width="100%" alt="Open to analyst roles and learning opportunities, anywhere.">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/footer-3d-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/footer-3d-light.svg">
+      <img src="assets/footer-3d-light.svg" width="100%" alt="Have a data problem worth solving? Open to Business Analyst, Data Analyst, BI and Financial Analytics roles anywhere.">
     </picture>
   </a>
 </p>

@@ -1,64 +1,57 @@
-"""Generate Light & Dark animated Fish Tank SVGs from GitHub contributions.
-
-Uses BFS pathfinding across empty contribution cells + quadratic Bezier corner smoothing
-so the fish navigates naturally around active contribution blocks and eats empty-day dots.
-"""
+"""Generate Light & Dark Multicolour Animated Fish Tank SVGs from GitHub contributions."""
 from __future__ import annotations
 
 import datetime as dt
-import html
 import math
 import sys
 from collections import deque
-from pathlib import Path
 
-from city import PROFILE_DIR, fetch_github_data
+from city import PROFILE_DIR, fetch_github_data, hsl_hex
 
 THEMES = {
     "dark": {
-        "bg0": "#171A22",
-        "bg1": "#10131A",
-        "bg2": "#0A0C10",
-        "orb1": "#8BA8D9",
-        "orb1_op": "0.10",
+        "bg0": "#151A3E",
+        "bg1": "#0B0F26",
+        "bg2": "#050712",
+        "orb1": "#38BDF8",
+        "orb1_op": "0.20",
+        "orb2": "#8B5CF6",
+        "orb2_op": "0.18",
         "border": "#FFFFFF",
-        "border_op": "0.13",
-        "top_rim": "#FFFFFF",
-        "top_rim_op": "0.22",
-        "title": "#F5F5F7",
-        "muted": "#828694",
-        "accent": "#E4E9F2",
-        "water_line": "#FFFFFF",
-        "water_op": "0.045",
-        # 4 levels of active coral blocks (dark chrome/sapphire)
-        "levels": ["#3B4A68", "#5E7EB5", "#93C5FD", "#E4EEFF"],
-        "food": "#94A3B8",
-        "food_op": "0.62",
-        "fish_body": "#E4E9F2",
-        "fish_fin": "#93C5FD",
-        "fish_eye": "#0B0C0F",
-        "bubble": "#CBD5E1",
+        "border_op": "0.15",
+        "top_rim": "#E0F2FE",
+        "top_rim_op": "0.35",
+        "title": "#F8FAFC",
+        "muted": "#8FA0BF",
+        "water_line": "#38BDF8",
+        "water_op": "0.12",
+        "food": "#93C5FD",
+        "food_op": "0.65",
+        "fish_body": "#FB923C",
+        "fish_fin": "#FACC15",
+        "fish_eye": "#050712",
+        "bubble": "#7DD3FC",
     },
     "light": {
-        "bg0": "#F6FAFF",
-        "bg1": "#EAF2FC",
-        "bg2": "#DFECFA",
-        "orb1": "#93C5FD",
+        "bg0": "#F4F9FF",
+        "bg1": "#E7F1FC",
+        "bg2": "#DCE9F8",
+        "orb1": "#60A5FA",
         "orb1_op": "0.24",
-        "border": "#C3D6EC",
+        "orb2": "#34D399",
+        "orb2_op": "0.12",
+        "border": "#BDD4EE",
         "border_op": "0.95",
         "top_rim": "#FFFFFF",
-        "top_rim_op": "0.95",
-        "title": "#1D1D1F",
-        "muted": "#64748B",
-        "accent": "#0071E3",
+        "top_rim_op": "0.96",
+        "title": "#141821",
+        "muted": "#5E6D82",
         "water_line": "#0071E3",
-        "water_op": "0.06",
-        "levels": ["#93C5FD", "#60A5FA", "#2563EB", "#1E3A8A"],
+        "water_op": "0.10",
         "food": "#64748B",
-        "food_op": "0.45",
+        "food_op": "0.46",
         "fish_body": "#0071E3",
-        "fish_fin": "#60A5FA",
+        "fish_fin": "#38BDF8",
         "fish_eye": "#FFFFFF",
         "bubble": "#0071E3",
     },
@@ -96,7 +89,6 @@ def bfs_path(
 def build_swim_route(
     empty: set[tuple[int, int]], walls: set[tuple[int, int]], cols: int, rows: int
 ) -> list[tuple[int, int]]:
-    """Serpentine sweep of empty cells using BFS around active contribution walls."""
     targets = []
     for r in range(rows):
         row_cols = range(cols) if r % 2 == 0 else range(cols - 1, -1, -1)
@@ -115,15 +107,11 @@ def build_swim_route(
         for pt in seg[1:]:
             route.append(pt)
             visited.add(pt)
-    # Close loop smoothly back to start
-    back = bfs_path(route[-1], route[0], cols, rows, walls)
-    route.extend(back[1:])
+    route.extend(bfs_path(route[-1], route[0], cols, rows, walls)[1:])
     return route
 
 
 def smooth_svg_path(pts: list[tuple[float, float]]) -> tuple[str, list[float]]:
-    """Build rounded quadratic-Bezier path and cumulative arc-length fractions."""
-    # Remove consecutive duplicates & collinear midpoints
     cleaned: list[tuple[float, float]] = [pts[0]]
     for pt in pts[1:]:
         if pt != cleaned[-1]:
@@ -131,14 +119,12 @@ def smooth_svg_path(pts: list[tuple[float, float]]) -> tuple[str, list[float]]:
     if len(cleaned) < 2:
         return f"M {cleaned[0][0]:.1f} {cleaned[0][1]:.1f}", [0.0]
 
-    # Cumulative distances along original route points for accurate dot eat timing
     dists = [0.0]
     for a, b in zip(pts, pts[1:]):
         dists.append(dists[-1] + math.hypot(b[0] - a[0], b[1] - a[1]))
     total_len = dists[-1] or 1.0
     fracs = [d / total_len for d in dists]
 
-    # Smooth path with quadratic corners
     cmds = [f"M {cleaned[0][0]:.1f} {cleaned[0][1]:.1f}"]
     for i in range(1, len(cleaned) - 1):
         p0, p1, p2 = cleaned[i - 1], cleaned[i], cleaned[i + 1]
@@ -160,7 +146,7 @@ def smooth_svg_path(pts: list[tuple[float, float]]) -> tuple[str, list[float]]:
 
 def render_fish(days: list[tuple[str, int]], mode: str) -> str:
     t = THEMES[mode]
-    w, h = 1200, 312
+    w, h = 1200, 316
     pad = (dt.date.fromisoformat(days[0][0]).weekday() + 1) % 7
     cells = [(pad + i, c) for i, (_, c) in enumerate(days)]
     cols = max(i // 7 for i, _ in cells) + 1
@@ -168,7 +154,7 @@ def render_fish(days: list[tuple[str, int]], mode: str) -> str:
     peak = max((c for _, c in cells), default=1) or 1
 
     cell_x = lambda c: 54.0 + c * 20.9
-    cell_y = lambda r: 108.0 + r * 26.5
+    cell_y = lambda r: 108.0 + r * 27.0
 
     walls: set[tuple[int, int]] = set()
     empty: set[tuple[int, int]] = set()
@@ -185,66 +171,68 @@ def render_fish(days: list[tuple[str, int]], mode: str) -> str:
     route_xy = [(cell_x(c), cell_y(r)) for c, r in route_cells]
     path_d, fracs = smooth_svg_path(route_xy)
 
-    # First arrival time fraction at each empty cell
     eat_frac: dict[tuple[int, int], float] = {}
     for cell, fr in zip(route_cells, fracs):
         if cell in empty and cell not in eat_frac:
             eat_frac[cell] = min(max(fr, 0.002), 0.985)
 
-    dur = 46.0
+    dur = 45.0
     blocks = []
     foods = []
     for (c, r), cnt in sorted(counts.items()):
         x, y = cell_x(c), cell_y(r)
         if cnt > 0:
-            lv = min(3, int((cnt / peak) * 3.999))
+            ratio = cnt / peak
+            if mode == "dark":
+                hue = (155.0 + (c / max(cols - 1, 1)) * 200.0) % 360.0
+                col = hsl_hex(hue, 0.85, 0.54 + 0.18 * ratio)
+            else:
+                hue = 178.0 + (c / max(cols - 1, 1)) * 68.0
+                col = hsl_hex(hue, 0.78, 0.62 - 0.22 * ratio)
             blocks.append(
-                f'<rect x="{x - 7.5:.1f}" y="{y - 7.5:.1f}" width="15" height="15" rx="4" '
-                f'fill="{t["levels"][lv]}"/>'
+                f'<rect x="{x - 7.5:.1f}" y="{y - 7.5:.1f}" width="15" height="15" rx="4.5" fill="{col}"/>'
             )
         else:
             fr = eat_frac.get((c, r), 0.5)
             f0 = max(0.001, fr - 0.004)
             f1 = min(0.996, fr + 0.002)
             foods.append(
-                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.7" fill="{t["food"]}" opacity="{t["food_op"]}">'
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.8" fill="{t["food"]}" opacity="{t["food_op"]}">'
                 f'<animate attributeName="opacity" values="{t["food_op"]};{t["food_op"]};0;0;{t["food_op"]}" '
                 f'keyTimes="0;{f0:.4f};{f1:.4f};0.997;1" dur="{dur:.1f}s" repeatCount="indefinite"/>'
                 f"</circle>"
             )
 
-    # Subtle ambient rising bubbles in background
     bubbles = []
     for bx, by, br, bdur, bbeg in [
-        (220, 275, 2.5, 6.5, 0.5),
-        (540, 280, 2.0, 8.0, 2.2),
-        (860, 278, 2.8, 7.2, 4.1),
-        (1060, 270, 2.2, 6.8, 1.4),
+        (210, 282, 2.8, 6.2, 0.4),
+        (520, 286, 2.2, 7.6, 2.0),
+        (840, 284, 3.0, 6.8, 3.7),
+        (1070, 278, 2.4, 6.4, 1.3),
     ]:
         bubbles.append(
-            f'<circle cx="{bx}" cy="{by}" r="{br}" fill="none" stroke="{t["bubble"]}" stroke-opacity="0.32" stroke-width="1">'
+            f'<circle cx="{bx}" cy="{by}" r="{br}" fill="none" stroke="{t["bubble"]}" stroke-opacity="0.45" stroke-width="1.2">'
             f'<animate attributeName="cy" values="{by};92" dur="{bdur}s" begin="{bbeg}s" repeatCount="indefinite"/>'
-            f'<animate attributeName="opacity" values="0;0.45;0" dur="{bdur}s" begin="{bbeg}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" values="0;0.55;0" dur="{bdur}s" begin="{bbeg}s" repeatCount="indefinite"/>'
             f"</circle>"
         )
 
-    # Sleek minimalist animated fish with gently wagging tail fin
     fish_svg = (
         f'<g class="smil">'
-        f'<g>'
-        f'<path d="M-11,0 L-22,-8 L-19,0 L-22,8 Z" fill="{t["fish_fin"]}" opacity="0.9">'
-        f'<animateTransform attributeName="transform" type="rotate" values="-11 -11 0;11 -11 0;-11 -11 0" dur="0.55s" repeatCount="indefinite"/>'
+        f"<g>"
+        f'<path d="M-11,0 L-24,-9 L-20,0 L-24,9 Z" fill="{t["fish_fin"]}" opacity="0.95">'
+        f'<animateTransform attributeName="transform" type="rotate" values="-12 -11 0;12 -11 0;-12 -11 0" dur="0.52s" repeatCount="indefinite"/>'
         f"</path>"
-        f'<path d="M-12,0 C-7,-8 6,-9 14,0 C6,9 -7,8 -12,0 Z" fill="{t["fish_body"]}"/>'
-        f'<circle cx="7.5" cy="-2" r="1.9" fill="{t["fish_eye"]}"/>'
+        f'<path d="M-13,0 C-7,-9 7,-10 15,0 C7,10 -7,9 -13,0 Z" fill="{t["fish_body"]}"/>'
+        f'<circle cx="8" cy="-2" r="2.1" fill="{t["fish_eye"]}"/>'
         f"</g>"
         f'<animateMotion dur="{dur:.1f}s" repeatCount="indefinite" rotate="auto" path="{path_d}"/>'
         f"</g>"
     )
 
     font_css = (
-        ".h{font-family:-apple-system,BlinkMacSystemFont,'SF Pro Display','Inter','Segoe UI',sans-serif;font-weight:700}"
-        ".m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:500}"
+        ".h{font-family:'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-weight:700}"
+        ".b{font-family:'Helvetica Neue',Helvetica,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;font-weight:500}"
         "@media (prefers-reduced-motion:reduce){*{animation:none!important}.smil{display:none}}"
     )
     defs = (
@@ -263,12 +251,15 @@ def render_fish(days: list[tuple[str, int]], mode: str) -> str:
         f'<stop offset="0%" stop-color="{t["orb1"]}" stop-opacity="{t["orb1_op"]}"/>'
         f'<stop offset="100%" stop-color="{t["orb1"]}" stop-opacity="0"/>'
         f"</radialGradient>"
-        f'<clipPath id="clip"><rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="22"/></clipPath>'
+        f'<radialGradient id="orb2" cx="15%" cy="85%" r="50%">'
+        f'<stop offset="0%" stop-color="{t["orb2"]}" stop-opacity="{t["orb2_op"]}"/>'
+        f'<stop offset="100%" stop-color="{t["orb2"]}" stop-opacity="0"/>'
+        f"</radialGradient>"
+        f'<clipPath id="clip"><rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="24"/></clipPath>'
     )
-
     water_waves = (
-        f'<path d="M0 90 Q300 82 600 90 T1200 90" fill="none" stroke="{t["water_line"]}" stroke-opacity="{t["water_op"]}" stroke-width="1.2"/>'
-        f'<path d="M0 286 Q300 278 600 286 T1200 286" fill="none" stroke="{t["water_line"]}" stroke-opacity="{t["water_op"]}" stroke-width="1.2"/>'
+        f'<path d="M0 90 Q300 82 600 90 T1200 90" fill="none" stroke="{t["water_line"]}" stroke-opacity="{t["water_op"]}" stroke-width="1.4"/>'
+        f'<path d="M0 290 Q300 282 600 290 T1200 290" fill="none" stroke="{t["water_line"]}" stroke-opacity="{t["water_op"]}" stroke-width="1.4"/>'
     )
 
     return (
@@ -279,18 +270,18 @@ def render_fish(days: list[tuple[str, int]], mode: str) -> str:
         f'<g clip-path="url(#clip)">'
         f'<rect width="{w}" height="{h}" fill="url(#bg)"/>'
         f'<rect width="{w}" height="{h}" fill="url(#orb1)"/>'
+        f'<rect width="{w}" height="{h}" fill="url(#orb2)"/>'
         + water_waves
-        + f'<text x="42" y="40" class="m" font-size="11.5" letter-spacing="1.5" fill="{t["accent"]}">CONTRIBUTION AQUARIUM</text>'
-        f'<text x="42" y="72" class="h" font-size="25" letter-spacing="-0.6" fill="{t["title"]}">Fish Tank</text>'
-        f'<text x="1158" y="68" text-anchor="end" class="m" font-size="13" fill="{t["muted"]}">Empty days become food · Active days stay lit</text>'
+        + f'<text x="42" y="60" class="h" font-size="30" letter-spacing="-0.7" fill="{t["title"]}">Fish Tank</text>'
+        f'<text x="1158" y="58" text-anchor="end" class="b" font-size="16" fill="{t["muted"]}">Empty days become food · Active days stay lit</text>'
         + "".join(bubbles)
         + "".join(blocks)
         + "".join(foods)
         + fish_svg
         + "</g>"
-        f'<rect x="0.75" y="0.75" width="{w - 1.5}" height="{h - 1.5}" rx="22" '
-        f'fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.5"/>'
-        f'<line x1="22" y1="1.5" x2="{w - 22}" y2="1.5" stroke="url(#topRim)" stroke-width="1.5"/>'
+        f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="24" '
+        f'fill="none" stroke="{t["border"]}" stroke-opacity="{t["border_op"]}" stroke-width="1.6"/>'
+        f'<line x1="24" y1="1.8" x2="{w - 24}" y2="1.8" stroke="url(#topRim)" stroke-width="1.8"/>'
         f"</svg>"
     )
 
