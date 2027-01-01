@@ -1,4 +1,4 @@
-"""Draws assets/activity-market.svg and activity-surface.svg from GitHub contributions."""
+"""Draws assets/city.svg and fish.svg from GitHub contributions."""
 import datetime as dt,json,os,re,urllib.request as U
 from pathlib import Path
 USER='harshded'; A=Path(__file__).resolve().parent.parent/'assets'
@@ -19,42 +19,40 @@ days=fetch()
 assert len(days)>300,'contribution data incomplete; keeping the old images'
 n=[c for _,c in days]
 FONT=re.search(r'<style>(.*?)@media',(A/'hero.svg').read_text(),re.S).group(1)
-def T(x,y,s,size,fill='#EAF6F3',c='b',a='start'):
+def T(x,y,s,size,fill='#F2F2F0',c='b',a='start'):
     return f'<text x="{x}" y="{y}" class="{c}" font-size="{size}" fill="{fill}" text-anchor="{a}">{s}</text>'
-def save(name,h,body,label):
-    (A/f'{name}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 {h}" width="1200" height="{h}" role="img" aria-label="{label}"><style>{FONT}.in{{animation:in 1.2s ease-out}}@keyframes in{{from{{opacity:0}}}}@media (prefers-reduced-motion:reduce){{.in{{animation:none}}}}</style><rect width="1200" height="{h}" rx="20" fill="#071A1F"/>{body}</svg>')
-best=run=0
-for c in n:
-    run=run+1 if c else 0; best=max(best,run)
-# market chart: candles of the rolling 7-day total
-roll=[sum(n[max(0,i-6):i+1]) for i in range(len(n))]
-weeks=[roll[i:i+7] for i in range(0,len(roll),7)]
-top=max(max(roll),1); Y=lambda v:460-v/top*230
-b=T(36,52,'Contribution market',30,c='h')+T(1164,50,f'Updated {days[-1][0]}',18,'#9DBBB7',a='end')
-for i,(v,l,col) in enumerate([(sum(n),'contributions in a year','#3EE6B5'),(sum(1 for c in n if c),'active days','#FFC857'),(best,'day best streak','#FF7A6B'),(max(n),'most in one day','#6BB8FF')]):
-    x=36+i*285; b+=T(x,116,f'{v:,}',38,col,'h')+T(x,144,l,18,'#9DBBB7')
-for k in range(3):
-    v=round(top*k/2); b+=f'<path d="M36 {Y(v)}H1120" stroke="#fff" stroke-opacity=".08"/>'+T(1164,Y(v)+5,v,16,'#9DBBB7',a='end')
-b+='<g>'
-for i,w in enumerate(weeks):
-    x=44+i*20.3; o,c=w[0],w[-1]; col='#3EE6B5' if c>=o else '#FF7A6B'
-    b+=f'<path d="M{x+6} {Y(max(w))}V{Y(min(w))}" stroke="{col}" stroke-width="2"/><rect x="{x}" y="{Y(max(o,c))}" width="12" height="{max(3,abs(Y(o)-Y(c)))}" rx="2" fill="{col}"/>'
-b+='</g>'+T(36,498,'Weekly candles of the 7-day running total. Green closed level or higher, red closed lower.',18,'#9DBBB7')
-save('activity-market',520,b,f'{sum(n)} contributions in the last year, best streak {best} days')
-# 3D surface: weeks across, weekdays deep
+def save(name,h,body,label,css=''):
+    (A/f'{name}.svg').write_text(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 {h}" width="1200" height="{h}" role="img" aria-label="{label}"><style>{FONT}{css}@media (prefers-reduced-motion:reduce){{*{{animation:none!important}}}}</style><rect x="1" y="1" width="1198" height="{h-2}" rx="16" fill="#101114" stroke="#26282E" stroke-width="2"/>{body}</svg>')
 pad=(dt.date.fromisoformat(days[0][0]).weekday()+1)%7
-cells=[0]*pad+n; cells+=[0]*(-len(cells)%7)
-g=[cells[i:i+7] for i in range(0,len(cells),7)]
+cells=[(pad+i,c) for i,c in enumerate(n)]
 peak=max(max(n),1)
-def P(w,d): 
-    z=(g[w][d]/peak)**.5
-    return (70+w*18+d*22, 250+d*24-w*1.2-z*150), z
-b=T(36,52,'Activity surface',30,c='h')+T(36,86,'Each peak is a busy day. Weeks run left to right, Sunday at the back, Saturday in front.',18,'#9DBBB7')+'<g>'
-for d in range(6):
-    for w in range(len(g)-1):
-        q=[P(w,d),P(w+1,d),P(w+1,d+1),P(w,d+1)]
-        z=max(v for _,v in q)
-        col='#FFC857' if z>.75 else '#3EE6B5' if z>.3 else '#1C7C72' if z>0 else '#0F3A3F'
-        pts=' '.join(f'{x:.0f},{y:.0f}' for (x,y),_ in q)
-        b+=f'<polygon points="{pts}" fill="{col}" fill-opacity=".92" stroke="#7FF5D4" stroke-opacity=".35"/>'
-save('activity-surface',430,b+'</g>','3D surface of daily GitHub contributions over the last year')
+# city: one lot per day, a building where there was work
+def poly(pts,fill): return '<polygon points="'+' '.join(f'{x:.0f},{y:.0f}' for x,y in pts)+f'" fill="{fill}"/>'
+b=T(36,52,'Contribution city',28,c='h')+T(1164,50,f'{sum(n):,} contributions in the last year',18,'#96989F',a='end')
+for i,c in sorted(cells,key=lambda t:(t[0]//7)*5+(t[0]%7)*11):
+    w,d=divmod(i,7); x=130+w*19-d*14; y=170+w*5+d*11
+    h=12+120*(c/peak)**.5 if c else 0
+    q=[(x,y),(x+15,y+4),(x+4,y+13),(x-11,y+9)]
+    up=[(px,py-h) for px,py in q]
+    if c:
+        b+=poly([q[3],q[2],up[2],up[3]],'#7563C4')+poly([q[2],q[1],up[1],up[2]],'#55478F')+poly(up,'#CFC2FF')
+    else: b+=poly(q,'#1E2026')
+save('city',540,b,f'3D city of {sum(n)} contributions')
+# fish tank: food sits in empty days and disappears as the fish passes
+S=49; X=lambda w:52+w*21; Y=lambda d:96+d*26
+cols=max(i//7 for i,_ in cells)+1
+b=T(36,52,'Fish tank',28,c='h')+T(1164,50,'Empty days are food. Working days stay.',18,'#96989F',a='end')
+for i,c in cells:
+    w,d=divmod(i,7)
+    if c: b+=f'<rect x="{X(w)-7}" y="{Y(d)-7}" width="14" height="14" rx="3" fill="#B9A7FF"/>'
+    else:
+        frac=w/(cols-1); t=(d+(frac if d%2==0 else 1-frac))*S/7
+        b+=f'<circle class="f" style="animation-delay:{t:.2f}s" cx="{X(w)}" cy="{Y(d)}" r="3" fill="#6C6E76"/>'
+keys=''
+for d in range(7):
+    a,z=(0,cols-1) if d%2==0 else (cols-1,0); face=1 if d%2==0 else -1
+    for p,w in [(d*100/7,a),((d+1)*100/7-.01,z)]:
+        keys+=f'{p:.2f}%{{transform:translate({X(w)}px,{Y(d)}px) scaleX({face})}}'
+b+='<g class="swim"><path d="M-14 0L-27-10V10Z" fill="#F2A27A"/><ellipse rx="17" ry="10" fill="#F2A27A"/><circle cx="9" cy="-3" r="2.5" fill="#101114"/></g>'
+css=f'.f{{animation:eat {S}s linear infinite}}@keyframes eat{{0%,96%{{opacity:0}}100%{{opacity:1}}}}.swim{{transform:translate({X(0)}px,{Y(0)}px);animation:go {S}s linear infinite}}@keyframes go{{{keys}}}'
+save('fish',290,b,'Animated fish tank made from the contribution graph',css)

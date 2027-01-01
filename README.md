@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Harshad Malgonde: business analytics, financial decisions and BI engineering">
+  <img src="assets/hero.svg" width="100%" alt="Harshad Malgonde. Open to analyst roles and learning opportunities, anywhere">
 </p>
 
 <p align="center">
@@ -8,35 +8,46 @@
 
 <p align="center">
   <a href="https://harshded.github.io/Harshad-Portfolio/"><img src="assets/link-portfolio.svg" width="32%" alt="Portfolio"></a>
-  <a href="https://linkedin.com/in/harshad-malgonde"><img src="assets/link-linkedin.svg" width="32%" alt="LinkedIn"></a>
+  <a href="https://linkedin.com/in/harshad-malgonde"><img src="assets/link-linkedin.svg" width="32%" alt="Linkedin"></a>
   <a href="mailto:harshad.malgonde@gmail.com"><img src="assets/link-email.svg" width="32%" alt="Email"></a>
 </p>
 
+### Featured work
+
 <p align="center">
-  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+  <a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app"><img src="assets/project-1.svg" width="49%" alt="Quant Finance Suite"></a>
+  <a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app"><img src="assets/project-2.svg" width="49%" alt="Financial Benchmarking"></a>
 </p>
 
 <p align="center">
-  <a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app"><img src="assets/project-1.svg" width="49%" alt="Quant Finance Suite: −31.6% portfolio risk at minimum variance"></a>
-  <a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app"><img src="assets/project-2.svg" width="49%" alt="Financial Benchmarking: 28.55% revenue CAGR, against 21.38%"></a>
-  <a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><img src="assets/project-3.svg" width="49%" alt="Smart Fleet Analytics: 13.9M simulated GPS rows processed"></a>
-  <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="assets/project-4.svg" width="49%" alt="Telecom BI and Visuals: 3 custom visuals built from scratch"></a>
+  <a href="https://github.com/harshded/Quant-Finance-Efficient-Frontier-WACC-DCF"><img src="assets/btn-repo.svg" width="24.5%" alt="Quant Finance Suite repository"></a><a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app"><img src="assets/btn-site.svg" width="24.5%" alt="Quant Finance Suite live site"></a>
+  <a href="https://github.com/harshded/MOFSL-vs-Geojit-Financial-Benchmarking"><img src="assets/btn-repo.svg" width="24.5%" alt="Financial Benchmarking repository"></a><a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app"><img src="assets/btn-site.svg" width="24.5%" alt="Financial Benchmarking live site"></a>
 </p>
 
 <p align="center">
-  <img src="assets/header-tools.svg" width="100%" alt="What I work with">
+  <a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><img src="assets/project-3.svg" width="49%" alt="Smart Fleet Analytics"></a>
+  <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="assets/project-4.svg" width="49%" alt="Telecom BI and Visuals"></a>
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Power BI, Excel, Tableau, Python, R, SQL, AWS, TypeScript, D3.js">
+  <a href="https://github.com/harshded/PMPML-Smart-Fleet-Analytics"><img src="assets/btn-repo.svg" width="24.5%" alt="Smart Fleet Analytics repository"></a><a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><img src="assets/btn-site.svg" width="24.5%" alt="Smart Fleet Analytics live site"></a>
+  <a href="https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="assets/btn-repo.svg" width="24.5%" alt="Telecom BI and Visuals repository"></a><a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="assets/btn-site.svg" width="24.5%" alt="Telecom BI and Visuals live site"></a>
+</p>
+
+### Tools
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use">
+</p>
+
+### Activity
+
+<p align="center">
+  <img src="assets/city.svg" width="100%" alt="Contributions drawn as a 3D city, one building per active day">
 </p>
 
 <p align="center">
-  <img src="assets/activity-market.svg" width="100%" alt="GitHub contributions drawn as a stock market chart">
-</p>
-
-<p align="center">
-  <img src="assets/activity-surface.svg" width="100%" alt="3D surface of daily GitHub contributions">
+  <img src="assets/fish.svg" width="100%" alt="A fish swims through the empty days of the contribution graph">
 </p>
 
 <details>
@@ -50,7 +61,7 @@
 </details>
 
 <details>
-<summary><b>All 14 live projects, with results and demos</b></summary>
+<summary><b>All 14 live projects</b></summary>
 <br>
 
 <details>
@@ -104,7 +115,3 @@
 </details>
 
 </details>
-
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Open to analyst and BI roles">
-</p>
