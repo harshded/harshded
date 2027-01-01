@@ -41,11 +41,8 @@
   <a href="https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="assets/btn-repo.svg" width="24.2%" alt="Telecom BI repository"></a>
 </p>
 
-### Activity
 
-<p align="center">
-  <img src="profile/city-3d.svg" width="100%" alt="3D Contribution City built from live GitHub contributions, updated daily.">
-</p>
+
 
 <details>
 <summary><b>Experience &amp; all 14 live interactive projects</b></summary>
