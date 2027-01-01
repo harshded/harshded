@@ -5,14 +5,20 @@
 </p>
 
 <p align="center">
-  <a href="https://harshded.github.io/Harshad-Portfolio/"><img src="assets/bento-focus.svg" width="62.5%" alt="Focus and verified record: 14 live interactive apps, telecom Power BI redesign delivered 5 days early, 7 Excel MIS workflows and 3 D3.js custom visuals."></a>
-  <a href="https://harshded.github.io/Harshad-Portfolio/"><img src="assets/bento-motion.svg" width="36.3%" alt="Animated visionOS frosted glass showcase: Quant and Finance, Power BI and D3.js, AWS and SQL Data, Wealth MIS. Always Learning, Craft, Clarity, Precision."></a>
-</p>
-
-<p align="center">
   <a href="https://harshded.github.io/Harshad-Portfolio/"><img src="assets/link-portfolio.svg" width="32.8%" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/harshad-malgonde"><img src="assets/link-linkedin.svg" width="32.8%" alt="LinkedIn"></a>
   <a href="mailto:harshad.malgonde@gmail.com"><img src="assets/link-email.svg" width="32.8%" alt="Email"></a>
+</p>
+
+<p align="center">
+  <a href="https://harshded.github.io/Harshad-Portfolio/"><img src="assets/bento-focus.svg" width="62.5%" alt="Focus and verified record: 14 live interactive apps, telecom Power BI redesign delivered 5 days early, 7 Excel MIS workflows and 3 D3.js custom visuals."></a>
+  <a href="https://harshded.github.io/Harshad-Portfolio/"><img src="assets/bento-motion.svg" width="36.3%" alt="Focus areas: quant and finance, Power BI and D3.js, AWS and SQL data, wealth MIS."></a>
+</p>
+
+### Tools
+
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Power BI, Excel, Tableau, SQL Server, Python, R, pandas, scikit-learn, Streamlit, pytest, AWS, TypeScript, D3.js, React, Git, GitHub">
 </p>
 
 ### Featured Work
@@ -33,12 +39,6 @@
   <a href="https://github.com/harshded/PMPML-Smart-Fleet-Analytics"><img src="assets/btn-repo.svg" width="24.2%" alt="Smart Fleet Analytics repository"></a>
   <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="assets/btn-site.svg" width="24.2%" alt="Telecom BI live showcase"></a>
   <a href="https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="assets/btn-repo.svg" width="24.2%" alt="Telecom BI repository"></a>
-</p>
-
-### Tools
-
-<p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Power BI, Excel, Tableau, SQL Server, Python, R, pandas, scikit-learn, Streamlit, pytest, AWS, TypeScript, D3.js, React, Git, GitHub">
 </p>
 
 ### Activity
