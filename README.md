@@ -9,63 +9,30 @@
 </p>
 
 <p align="center">
-  <a href="https://harshded.github.io/Harshad-Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg"><img src="assets/link-portfolio-light.svg" width="32.2%" alt="Portfolio"></picture></a>
-  <a href="https://linkedin.com/in/harshad-malgonde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg"><img src="assets/link-linkedin-light.svg" width="32.2%" alt="LinkedIn"></picture></a>
-  <a href="mailto:harshad.malgonde@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg"><img src="assets/link-email-light.svg" width="32.2%" alt="Email"></picture></a>
+  <a href="https://harshded.github.io/Harshad-Portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg"><img src="assets/link-portfolio-light.svg" width="32.8%" alt="Portfolio"></picture></a>
+  <a href="https://linkedin.com/in/harshad-malgonde"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg"><img src="assets/link-linkedin-light.svg" width="32.8%" alt="LinkedIn"></picture></a>
+  <a href="mailto:harshad.malgonde@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg"><img src="assets/link-email-light.svg" width="32.8%" alt="Email"></picture></a>
 </p>
 
 ### Featured Work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg">
-          <img src="assets/project-1-light.svg" width="100%" alt="Quant Finance Suite">
-        </picture>
-      </a>
-      <br/>
-      <strong><a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app">Open live site ↗</a></strong> &nbsp;·&nbsp; <a href="https://github.com/harshded/Quant-Finance-Efficient-Frontier-WACC-DCF">Open repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg">
-          <img src="assets/project-2-light.svg" width="100%" alt="MOFSL vs. Geojit Financial Benchmarking">
-        </picture>
-      </a>
-      <br/>
-      <strong><a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app">Open live site ↗</a></strong> &nbsp;·&nbsp; <a href="https://github.com/harshded/MOFSL-vs-Geojit-Financial-Benchmarking">Open repository ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://pmpml-smart-fleet-analytics.streamlit.app/">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg">
-          <img src="assets/project-3-light.svg" width="100%" alt="PMPML Smart Fleet Analytics">
-        </picture>
-      </a>
-      <br/>
-      <strong><a href="https://pmpml-smart-fleet-analytics.streamlit.app/">Open live site ↗</a></strong> &nbsp;·&nbsp; <a href="https://github.com/harshded/PMPML-Smart-Fleet-Analytics">Open repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg">
-          <source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg">
-          <img src="assets/project-4-light.svg" width="100%" alt="Enterprise Telecom BI and Custom Visuals">
-        </picture>
-      </a>
-      <br/>
-      <strong><a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI">Open live showcase ↗</a></strong> &nbsp;·&nbsp; <a href="https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI">Open repository ↗</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-1-light.svg"><img src="assets/project-1-light.svg" width="49.4%" alt="Quant Finance Suite"></picture></a>
+  <a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-2-light.svg"><img src="assets/project-2-light.svg" width="49.4%" alt="MOFSL vs. Geojit Financial Benchmarking"></picture></a><br/>
+  <a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.svg"><img src="assets/btn-site-light.svg" width="24.2%" alt="Quant Finance Suite live site"></picture></a>
+  <a href="https://github.com/harshded/Quant-Finance-Efficient-Frontier-WACC-DCF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-repo-light.svg"><img src="assets/btn-repo-light.svg" width="24.2%" alt="Quant Finance Suite repository"></picture></a>
+  <a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.svg"><img src="assets/btn-site-light.svg" width="24.2%" alt="MOFSL vs. Geojit live site"></picture></a>
+  <a href="https://github.com/harshded/MOFSL-vs-Geojit-Financial-Benchmarking"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-repo-light.svg"><img src="assets/btn-repo-light.svg" width="24.2%" alt="MOFSL vs. Geojit repository"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-3-light.svg"><img src="assets/project-3-light.svg" width="49.4%" alt="PMPML Smart Fleet Analytics"></picture></a>
+  <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/project-4-light.svg"><img src="assets/project-4-light.svg" width="49.4%" alt="Enterprise Telecom BI and Custom Visuals"></picture></a><br/>
+  <a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.svg"><img src="assets/btn-site-light.svg" width="24.2%" alt="Smart Fleet Analytics live site"></picture></a>
+  <a href="https://github.com/harshded/PMPML-Smart-Fleet-Analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-repo-light.svg"><img src="assets/btn-repo-light.svg" width="24.2%" alt="Smart Fleet Analytics repository"></picture></a>
+  <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-site-light.svg"><img src="assets/btn-site-light.svg" width="24.2%" alt="Telecom BI live showcase"></picture></a>
+  <a href="https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/btn-repo-light.svg"><img src="assets/btn-repo-light.svg" width="24.2%" alt="Telecom BI repository"></picture></a>
+</p>
 
 ### Tools
 
@@ -103,40 +70,40 @@
 
 #### Financial Analytics &amp; Wealth Operations (4)
 
-| Project | Highlights &amp; Verified Outcomes | Live Demo |
+| Project | Highlights &amp; Verified Outcomes | Demo |
 |---|---|---|
-| **[MOFSL vs. Geojit Financial Benchmarking](https://github.com/harshded/MOFSL-vs-Geojit-Financial-Benchmarking)** | 8-year (`FY17–FY24`) CMIE ProwessIQ benchmarking (`28.55%` vs `21.38%` CAGR), DuPont ROE/ROA decomposition, stationary Nifty 50 beta (`β ≈ 0.60`), and bear-market stress-test terminal. | [Open site ↗](https://mofsl-vs-geojit-financial-benchmarking.streamlit.app) |
-| **[Quantitative Finance Suite — Frontier, WACC &amp; DCF](https://github.com/harshded/Quant-Finance-Efficient-Frontier-WACC-DCF)** | 21-year Nifty 50 + Gold Markowitz Efficient Frontier (**−31.6% risk** at `37.5/62.5` GMV), 3 corporate CAPM/WACC cases (`11.13%–20.24%`), and a 5-year DCF sensitivity grid. | [Open site ↗](https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app) |
-| **[Wealth Operations MIS Suite](https://github.com/harshded/Suvidha-Wealth-MIS-Suite)** | 7 live-formula `.xlsx` workbooks (`SUMIFS`, `INDEX/MATCH`, `TODAY()`) + 7-dashboard BYOD Streamlit app for RM workload, SIP bounces, CAS wallet-share, and KYC SLAs. | [Open site ↗](https://suvidha-wealth-mis-suite.streamlit.app) |
-| **[Global Unemployment &amp; Macroeconomic Regimes](https://github.com/harshded/Global-Unemployment-Macro-Regimes)** | Leak-free per-country lag pipeline (`TimeSeriesSplit`), honest negative-`R²` reporting, K-Means + PCA macro-regime clustering, and **33/33 `pytest`** guards across 10 economies (`2010–2023`). | [Open site ↗](https://global-unemployment-macro-regimes.streamlit.app) |
+| **[MOFSL vs. Geojit Financial Benchmarking](https://github.com/harshded/MOFSL-vs-Geojit-Financial-Benchmarking)** | 8-year (`FY17–FY24`) CMIE ProwessIQ benchmarking (`28.55%` vs `21.38%` CAGR), DuPont ROE/ROA decomposition, stationary Nifty 50 beta (`β ≈ 0.60`), and bear-market stress-test terminal. | [Live&nbsp;↗](https://mofsl-vs-geojit-financial-benchmarking.streamlit.app) |
+| **[Quantitative Finance Suite — Frontier, WACC &amp; DCF](https://github.com/harshded/Quant-Finance-Efficient-Frontier-WACC-DCF)** | 21-year Nifty 50 + Gold Markowitz Efficient Frontier (**−31.6% risk** at `37.5/62.5` GMV), 3 corporate CAPM/WACC cases (`11.13%–20.24%`), and a 5-year DCF sensitivity grid. | [Live&nbsp;↗](https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app) |
+| **[Wealth Operations MIS Suite](https://github.com/harshded/Suvidha-Wealth-MIS-Suite)** | 7 live-formula `.xlsx` workbooks (`SUMIFS`, `INDEX/MATCH`, `TODAY()`) + 7-dashboard BYOD Streamlit app for RM workload, SIP bounces, CAS wallet-share, and KYC SLAs. | [Live&nbsp;↗](https://suvidha-wealth-mis-suite.streamlit.app) |
+| **[Global Unemployment &amp; Macroeconomic Regimes](https://github.com/harshded/Global-Unemployment-Macro-Regimes)** | Leak-free per-country lag pipeline (`TimeSeriesSplit`), honest negative-`R²` reporting, K-Means + PCA macro-regime clustering, and **33/33 `pytest`** guards across 10 economies (`2010–2023`). | [Live&nbsp;↗](https://global-unemployment-macro-regimes.streamlit.app) |
 
 #### Cloud Data Engineering &amp; Business Intelligence (3)
 
-| Project | Highlights &amp; Verified Outcomes | Live Demo |
+| Project | Highlights &amp; Verified Outcomes | Demo |
 |---|---|---|
-| **[PMPML Smart Fleet Analytics — AWS + Power BI](https://github.com/harshded/PMPML-Smart-Fleet-Analytics)** | 4-layer AWS pipeline (`EC2 → S3 → SQS → Lambda → Glue → Athena → RDS`) processing `13.9M` simulated bus GPS records (`42 GB` Parquet) with Athena Haversine geospatial joins. | [Open site ↗](https://pmpml-smart-fleet-analytics.streamlit.app/) |
-| **[Enterprise Telecom BI &amp; Power BI Custom Visuals](https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI)** | Star-schema telecom penetration dashboard redesign + 3 standalone **TypeScript &amp; D3.js v7** custom visuals (Bullet Chart, Multi-Mode Date Slicer, Toggle Button Slicer). | [Open showcase ↗](https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI) |
-| **[Retail Executive Scorecard — Power BI](https://github.com/harshded/Retail-Executive-Scorecard-Power-BI-Suite)** | 3-page star-schema retail BI suite (`ITEM_CCTR_MNTH_SLS` + 8 dimensions), tracking `$37.42M` regional revenue, supplier margins, and dynamic KPI switching. | [Open site ↗](https://retail-executive-scorecard-power-bi-suite.streamlit.app/) |
+| **[PMPML Smart Fleet Analytics — AWS + Power BI](https://github.com/harshded/PMPML-Smart-Fleet-Analytics)** | 4-layer AWS pipeline (`EC2 → S3 → SQS → Lambda → Glue → Athena → RDS`) processing `13.9M` simulated bus GPS records (`42 GB` Parquet) with Athena Haversine geospatial joins. | [Live&nbsp;↗](https://pmpml-smart-fleet-analytics.streamlit.app/) |
+| **[Enterprise Telecom BI &amp; Power BI Custom Visuals](https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI)** | Star-schema telecom penetration dashboard redesign + 3 standalone **TypeScript &amp; D3.js v7** custom visuals (Bullet Chart, Multi-Mode Date Slicer, Toggle Button Slicer). | [Live&nbsp;↗](https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI) |
+| **[Retail Executive Scorecard — Power BI](https://github.com/harshded/Retail-Executive-Scorecard-Power-BI-Suite)** | 3-page star-schema retail BI suite (`ITEM_CCTR_MNTH_SLS` + 8 dimensions), tracking `$37.42M` regional revenue, supplier margins, and dynamic KPI switching. | [Live&nbsp;↗](https://retail-executive-scorecard-power-bi-suite.streamlit.app/) |
 
 #### Supply Chain &amp; Operations Research (2)
 
-| Project | Highlights &amp; Verified Outcomes | Live Demo |
+| Project | Highlights &amp; Verified Outcomes | Demo |
 |---|---|---|
-| **[Maruti Suzuki Demand Forecasting, LP &amp; EOQ](https://github.com/harshded/Maruti-Suzuki-Demand-Forecasting-Optimization)** | 6 forecasting models benchmarked on 24 months of official dispatches (`FY25–FY26`, **5.78% MAPE**), 3-month Simplex LP (`Z* = ₹4,422.72 Cr` + shadow prices), and EOQ (`12,674` units). | [Open site ↗](https://maruti-suzuki-demand-forecasting-optimization.streamlit.app/) |
-| **[Zepto Quick-Commerce Sales &amp; Delivery SLA](https://github.com/harshded/Zepto-Quick-Commerce-Sales-SLA-Analytic)** | 6-table relational Python analysis (`10,000` orders, `₹5.01M`, `100` hubs), diagnosing **79.9% late SLA breach** (`3.5 km` radius cap → `92%` on-time) and cold-chain return triage. | [Open site ↗](https://zepto-quick-commerce-sales-sla-analytics.streamlit.app) |
+| **[Maruti Suzuki Demand Forecasting, LP &amp; EOQ](https://github.com/harshded/Maruti-Suzuki-Demand-Forecasting-Optimization)** | 6 forecasting models benchmarked on 24 months of official dispatches (`FY25–FY26`, **5.78% MAPE**), 3-month Simplex LP (`Z* = ₹4,422.72 Cr` + shadow prices), and EOQ (`12,674` units). | [Live&nbsp;↗](https://maruti-suzuki-demand-forecasting-optimization.streamlit.app/) |
+| **[Zepto Quick-Commerce Sales &amp; Delivery SLA](https://github.com/harshded/Zepto-Quick-Commerce-Sales-SLA-Analytic)** | 6-table relational Python analysis (`10,000` orders, `₹5.01M`, `100` hubs), diagnosing **79.9% late SLA breach** (`3.5 km` radius cap → `92%` on-time) and cold-chain return triage. | [Live&nbsp;↗](https://zepto-quick-commerce-sales-sla-analytics.streamlit.app) |
 
 #### Predictive ML, Marketing &amp; People Analytics (5)
 
-| Project | Highlights &amp; Verified Outcomes | Live Demo |
+| Project | Highlights &amp; Verified Outcomes | Demo |
 |---|---|---|
-| **[R Predictive Analytics &amp; Forecasting Suite](https://github.com/harshded/R-Predictive-Analytics-Forecasting-Suite)** | 5 refactored R pipelines: Telco Churn (`N=7,032`), ARIMA 12-month forecasts, Heart Disease RF, leakage-free SVM/NN, OLS/GLS AR(1) (`DW=0.95`), and 4 verified ML bug fixes. | [Open site ↗](https://r-predictive-analytics-forecasting-suite.streamlit.app) |
-| **[Marketing Varimax PCA Segmentation &amp; Cruise STP](https://github.com/harshded/Marketing-PCA-Customer-Segmentation-STP)** | Reduced 10 behavioural variables to 2 orthogonal Varimax PCA constructs (**75.4% variance**), with a 4-quadrant persona classifier and *AzureVoyage* dual-continent STP launch. | [Open site ↗](https://marketing-pca-customer-segmentation-stp.streamlit.app) |
-| **[IBM HR Employee Attrition — R + Python](https://github.com/harshded/IBM-HR-Attrition-R-Python-Analytics)** | Dual-language inferential statistics (`$2,046/mo` pay gap, `p < 0.001`, CLT resampling) plus class-balanced Logistic Regression and Random Forest (`N=1,470`). | [Open site ↗](https://ibm-hr-attrition-r-python-analytics.streamlit.app) |
-| **[Generational Work Values — EFA &amp; ANOVA](https://github.com/harshded/Generational-Work-Values-EFA-ANOVA-R-project)** | Exploratory Factor Analysis, One-Way ANOVA, and Tukey HSD across `N=1,066` respondents, separating generational myths from job-level engagement drivers. | [Open site ↗](https://harshded-generational-work-values.streamlit.app) |
-| **[Hospital Patient Satisfaction — CFA &amp; SEM](https://github.com/harshded/Hospital-Patient-Satisfaction-CFA-SEM)** | Stata 16 Confirmatory Factor Analysis and SEM (`N=300`, loadings `0.80–0.98`, AVE `0.75–0.80`), identifying Service Process and Medical Quality as tied #1 levers (`β = 0.26`). | [Open site ↗](https://hospital-patient-satisfaction-cfa-sem.streamlit.app) |
+| **[R Predictive Analytics &amp; Forecasting Suite](https://github.com/harshded/R-Predictive-Analytics-Forecasting-Suite)** | 5 refactored R pipelines: Telco Churn (`N=7,032`), ARIMA 12-month forecasts, Heart Disease RF, leakage-free SVM/NN, OLS/GLS AR(1) (`DW=0.95`), and 4 verified ML bug fixes. | [Live&nbsp;↗](https://r-predictive-analytics-forecasting-suite.streamlit.app) |
+| **[Marketing Varimax PCA Segmentation &amp; Cruise STP](https://github.com/harshded/Marketing-PCA-Customer-Segmentation-STP)** | Reduced 10 behavioural variables to 2 orthogonal Varimax PCA constructs (**75.4% variance**), with a 4-quadrant persona classifier and *AzureVoyage* dual-continent STP launch. | [Live&nbsp;↗](https://marketing-pca-customer-segmentation-stp.streamlit.app) |
+| **[IBM HR Employee Attrition — R + Python](https://github.com/harshded/IBM-HR-Attrition-R-Python-Analytics)** | Dual-language inferential statistics (`$2,046/mo` pay gap, `p < 0.001`, CLT resampling) plus class-balanced Logistic Regression and Random Forest (`N=1,470`). | [Live&nbsp;↗](https://ibm-hr-attrition-r-python-analytics.streamlit.app) |
+| **[Generational Work Values — EFA &amp; ANOVA](https://github.com/harshded/Generational-Work-Values-EFA-ANOVA-R-project)** | Exploratory Factor Analysis, One-Way ANOVA, and Tukey HSD across `N=1,066` respondents, separating generational myths from job-level engagement drivers. | [Live&nbsp;↗](https://harshded-generational-work-values.streamlit.app) |
+| **[Hospital Patient Satisfaction — CFA &amp; SEM](https://github.com/harshded/Hospital-Patient-Satisfaction-CFA-SEM)** | Stata 16 Confirmatory Factor Analysis and SEM (`N=300`, loadings `0.80–0.98`, AVE `0.75–0.80`), identifying Service Process and Medical Quality as tied #1 levers (`β = 0.26`). | [Live&nbsp;↗](https://hospital-patient-satisfaction-cfa-sem.streamlit.app) |
 
 </details>
 
 <p align="center">
-  <sub>Open to Business Analyst, Data Analyst, BI &amp; Financial Analytics roles — anywhere. &nbsp;·&nbsp; <a href="https://harshded.github.io/Harshad-Portfolio/">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/harshad-malgonde">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:harshad.malgonde@gmail.com">Email</a></sub>
+  <sub>Open to Business Analyst, Data Analyst, BI &amp; Financial Analytics roles — anywhere.<br/><a href="https://harshded.github.io/Harshad-Portfolio/">Portfolio</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/harshad-malgonde">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:harshad.malgonde@gmail.com">Email</a></sub>
 </p>

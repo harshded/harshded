@@ -199,25 +199,25 @@ def wrap_neu(
 def build_hero(t: dict, font_css: str) -> str:
     """Asymmetric Financial-Ledger Hero: Base Neumorphism + 1 Floating Liquid-Glass Proof Sheet."""
     w, h = 1200, 386
-    # Engraved architectural drafting ledger lines behind ONLY the right-side floating glass sheet
+    # Engraved architectural drafting lines & subtle calibration curve strictly clipped INSIDE the glass pane
     ledger_lines = []
-    for y_pos in range(44, 354, 28):
+    for y_pos in range(62, 340, 28):
         ledger_lines.append(
-            f'<line x1="704" y1="{y_pos}" x2="1162" y2="{y_pos}" '
+            f'<line x1="756" y1="{y_pos}" x2="1136" y2="{y_pos}" '
             f'stroke="{t["rule"]}" stroke-opacity="{t["rule_op"]}" stroke-width="1"/>'
         )
-    for x_pos in range(736, 1160, 48):
+    for x_pos in range(790, 1136, 48):
         ledger_lines.append(
-            f'<line x1="{x_pos}" y1="32" x2="{x_pos}" y2="354" '
+            f'<line x1="{x_pos}" y1="42" x2="{x_pos}" y2="344" '
             f'stroke="{t["rule"]}" stroke-opacity="{float(t["rule_op"]) * 0.7:.3f}" stroke-width="1"/>'
         )
-    # Subtle financial calibration curve drawn on the drafting paper BEHIND the floating glass sheet
-    curve_behind_glass = (
-        f'<path d="M 710 318 C 790 302, 855 242, 932 212 C 1012 180, 1082 142, 1158 76" '
-        f'fill="none" stroke="{t["accent"]}" stroke-opacity="0.34" stroke-width="2.5"/>'
+    curve_inside_glass = (
+        f'<path d="M 756 322 C 836 306, 902 250, 974 218 C 1038 190, 1088 156, 1136 96" '
+        f'fill="none" stroke="{t["accent"]}" stroke-opacity="0.26" stroke-width="2"/>'
     )
 
     glass_defs = (
+        f'<clipPath id="glassClip"><rect x="756" y="42" width="380" height="302" rx="18"/></clipPath>'
         f'<linearGradient id="glassPane" x1="0" y1="0" x2="1" y2="1">'
         f'<stop offset="0%" stop-color="{t["glass_fill0"]}" stop-opacity="{t["glass_op0"]}"/>'
         f'<stop offset="100%" stop-color="{t["glass_fill1"]}" stop-opacity="{t["glass_op1"]}"/>'
@@ -274,15 +274,16 @@ def build_hero(t: dict, font_css: str) -> str:
         f"Explore Portfolio  &#8599;</text>"
         f"</g>"
         f'<text x="348" y="320" class="b6" font-size="18" fill="{t["muted"]}">@harshded  ·  Python · Power BI · R · SQL</text>'
-        # Right drafting grid + curve sitting BEHIND the single floating Liquid-Glass proof sheet
-        + "".join(ledger_lines)
-        + curve_behind_glass
-        # Floating Liquid-Glass Sheet (ONLY floating glass layer in Hero — distinct radius 18)
+        # Floating Liquid-Glass Sheet (drafting grid + curve strictly clipped inside its rounded frame)
         + f'<g filter="url(#glassDrop)">'
         f'<rect x="756" y="42" width="380" height="302" rx="18" fill="url(#glassPane)" '
         f'stroke="url(#glassEdge)" stroke-width="1.6"/>'
-        f'<line x1="774" y1="43.5" x2="1118" y2="43.5" stroke="{t["glass_rim"]}" stroke-opacity="{t["glass_rim_op"]}" stroke-width="1.5"/>'
         f"</g>"
+        f'<g clip-path="url(#glassClip)">'
+        + "".join(ledger_lines)
+        + curve_inside_glass
+        + f"</g>"
+        f'<line x1="774" y1="43.5" x2="1118" y2="43.5" stroke="{t["glass_rim"]}" stroke-opacity="{t["glass_rim_op"]}" stroke-width="1.5"/>'
         f'<text x="786" y="76" class="b6" font-size="15.5" fill="{t["muted"]}">Verified Record</text>'
         + "".join(rows_svg)
     )
@@ -411,6 +412,26 @@ def build_tools(icons: list[list[str]], t: dict, font_css: str) -> str:
     )
 
 
+def build_slim_action(kind: str, t: dict, font_css: str) -> str:
+    """Slim 42px tactile action pill — eliminates GitHub <table> borders & Windows emoji arrow bugs."""
+    w, h = 290, 42
+    if kind == "site":
+        return (
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
+            f'role="img" aria-label="Open live site">'
+            f"<style>{font_css}</style>"
+            f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="11" fill="{t["accent"]}"/>'
+            f'<text x="{w // 2}" y="27" text-anchor="middle" class="d6" font-size="16" fill="{t["accent_ink"]}">'
+            f"Open live site  &#8599;</text>"
+            f"</svg>"
+        )
+    body = (
+        f'<text x="{w // 2}" y="27" text-anchor="middle" class="b6" font-size="16" fill="{t["ink"]}">'
+        f"Open repo  &#8599;</text>"
+    )
+    return wrap_neu(w, h, "Open repository", "", body, font_css, t, rx=11)
+
+
 def main() -> None:
     ASSETS.mkdir(parents=True, exist_ok=True)
     font_css = load_font_css()
@@ -442,6 +463,8 @@ def main() -> None:
         outputs = {
             f"hero-{mode}.svg": build_hero(t, font_css),
             f"tools-{mode}.svg": build_tools(icons, t, font_css),
+            f"btn-site-{mode}.svg": build_slim_action("site", t, font_css),
+            f"btn-repo-{mode}.svg": build_slim_action("repo", t, font_css),
         }
         for slug, title, sub, path_d in link_specs:
             outputs[f"{slug}-{mode}.svg"] = build_link_card(title, sub, path_d, t, font_css)
