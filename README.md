@@ -1,109 +1,59 @@
-<div align="center">
-
-<!-- Custom Self-Hosted Quant & BI Hero Command Banner -->
-<a href="https://harshded.github.io/Harshad-Portfolio/">
-  <img width="100%" src="./assets/header-banner.svg" alt="Harshad Malgonde — Business Analyst, Financial & Quantitative Analytics, BI Engineering" />
-</a>
-
-<br/>
-
-<!-- Animated Monospace Signal Line -->
-<a href="https://harshded.github.io/Harshad-Portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&repeat=true&width=760&height=34&lines=Business+Analytics+%C2%B7+Financial+Decision-Making;Enterprise+BI+%C2%B7+TypeScript+%26+D3.js+Custom+Visuals;Turning+complex+data+into+decision-ready+products" alt="Animated role tagline" />
-</a>
-
 <p align="center">
-  <a href="https://harshded.github.io/Harshad-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-0B1221?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/harshad-malgonde"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:harshad.malgonde@gmail.com"><img src="https://img.shields.io/badge/Email-0B1221?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
-  <a href="https://twitter.com/harshded"><img src="https://img.shields.io/badge/X-@harshded-0B1221?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <img src="https://komarev.com/ghpvc/?username=harshded&label=Views&color=0E7490&style=for-the-badge" alt="Profile Views" />
+  <img src="assets/hero.svg" width="100%" alt="Harshad Malgonde: business analytics, financial decisions and BI engineering">
 </p>
 
-</div>
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I turn messy data into decisions people can act on">
+</p>
 
-<img width="100%" src="./assets/divider.svg" alt="" />
+<p align="center">
+  <a href="https://harshded.github.io/Harshad-Portfolio/"><img src="assets/link-portfolio.svg" width="32%" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/harshad-malgonde"><img src="assets/link-linkedin.svg" width="32%" alt="LinkedIn"></a>
+  <a href="mailto:harshad.malgonde@gmail.com"><img src="assets/link-email.svg" width="32%" alt="Email"></a>
+</p>
 
-<br/>
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-## <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="24" alt="Waving hand" /> Profile Overview
+<p align="center">
+  <a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app"><img src="assets/project-1.svg" width="49%" alt="Quant Finance Suite: −31.6% portfolio risk at minimum variance"></a>
+  <a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app"><img src="assets/project-2.svg" width="49%" alt="Financial Benchmarking: 28.55% revenue CAGR, against 21.38%"></a>
+  <a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><img src="assets/project-3.svg" width="49%" alt="Smart Fleet Analytics: 13.9M simulated GPS rows processed"></a>
+  <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="assets/project-4.svg" width="49%" alt="Telecom BI and Visuals: 3 custom visuals built from scratch"></a>
+</p>
 
-<div align="center">
-  <img width="100%" src="./assets/analyst-bento.svg" alt="Analyst Profile Terminal and Verified Impact Bento Grid" />
-</div>
+<p align="center">
+  <img src="assets/header-tools.svg" width="100%" alt="What I work with">
+</p>
 
-<br/>
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Power BI, Excel, Tableau, Python, R, SQL, AWS, TypeScript, D3.js">
+</p>
 
-I work at the intersection of **business analytics, financial decision-making, and business intelligence**—building analytical workflows that turn complex data into clear, useful insights.
+<p align="center">
+  <img src="assets/activity-market.svg" width="100%" alt="GitHub contributions drawn as a stock market chart">
+</p>
+
+<p align="center">
+  <img src="assets/activity-surface.svg" width="100%" alt="3D surface of daily GitHub contributions">
+</p>
+
+<details>
+<summary><b>Experience and how I work</b></summary>
+<br>
 
 - **BI & Custom Visual R&D Intern — AAITCS Pvt. Ltd.:** Redesigned an enterprise telecom Power BI dashboard from SQL Server star-schema modelling through mobile UX. Delivered **5 days ahead of a 10-day schedule**, received direct US client appreciation, and built **3 standalone Power BI custom visuals** using **TypeScript** and **D3.js v7**.
 - **Wealth Operations & MIS:** Designed **7 live-formula Excel MIS workflows** and an interactive Streamlit operations suite supporting **3 Relationship Managers** across Mutual Funds (SIPs/Lumpsum), Insurance, and Corporate Fixed Deposits.
 - **Engineering Standard:** Reproducible `.py`, `.R`, `.sql`, `.pbix`, and `.xlsx` workflows backed by automated `pytest` checks, clean business narratives, and live browser-based demos.
 
-> *I enjoy solving problems where analytical rigour, practical business context, and thoughtful presentation meet.*
+</details>
 
-<img width="100%" src="./assets/divider.svg" alt="" />
+<details>
+<summary><b>All 14 live projects, with results and demos</b></summary>
+<br>
 
-<br/>
-
-## ⚡ Featured Interactive Work
-
-Click any visual preview to open the live browser app or inspect the underlying repository.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app">
-        <img src="https://raw.githubusercontent.com/harshded/Quant-Finance-Efficient-Frontier-WACC-DCF/main/assets/charts/01_markowitz_efficient_frontier.png" alt="Markowitz Efficient Frontier Preview" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>Quantitative Finance Suite — Frontier, WACC &amp; DCF</strong><br/>
-      <sub>21-year Nifty 50 + Gold Markowitz Frontier (<strong>−31.6% risk</strong> at <code>37.5/62.5</code> GMV), 3 CAPM/WACC cases &amp; 5-year DCF sensitivity grid.</sub><br/><br/>
-      <a href="https://quant-finance-efficient-frontier-wacc-dcf.streamlit.app"><img src="https://img.shields.io/badge/Live_App-0F766E?style=flat-square&logo=streamlit&logoColor=white" alt="Live Demo"/></a>
-      <a href="https://github.com/harshded/Quant-Finance-Efficient-Frontier-WACC-DCF"><img src="https://img.shields.io/badge/Source-0B1221?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app">
-        <img src="https://raw.githubusercontent.com/harshded/MOFSL-vs-Geojit-Financial-Benchmarking/main/assets/charts/01_revenue_cagr_trajectory.png" alt="MOFSL vs Geojit Financial Benchmarking Preview" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>MOFSL vs. Geojit Financial Benchmarking</strong><br/>
-      <sub>8-year (<code>FY17–FY24</code>) CMIE ProwessIQ benchmarking (<strong>28.55% vs. 21.38% CAGR</strong>), DuPont ROE/ROA &amp; bear-market stress test.</sub><br/><br/>
-      <a href="https://mofsl-vs-geojit-financial-benchmarking.streamlit.app"><img src="https://img.shields.io/badge/Live_App-0F766E?style=flat-square&logo=streamlit&logoColor=white" alt="Live Demo"/></a>
-      <a href="https://github.com/harshded/MOFSL-vs-Geojit-Financial-Benchmarking"><img src="https://img.shields.io/badge/Source-0B1221?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://pmpml-smart-fleet-analytics.streamlit.app/">
-        <img src="https://raw.githubusercontent.com/harshded/PMPML-Smart-Fleet-Analytics/main/assets/01_descriptive_overview.png" alt="PMPML Smart Fleet Analytics Preview" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>PMPML Smart Fleet Analytics — AWS + Power BI</strong><br/>
-      <sub>4-layer AWS pipeline processing <code>13.9M</code> simulated GPS rows (<code>42 GB</code> Parquet) with Athena Haversine geospatial joins.</sub><br/><br/>
-      <a href="https://pmpml-smart-fleet-analytics.streamlit.app/"><img src="https://img.shields.io/badge/Live_App-0F766E?style=flat-square&logo=streamlit&logoColor=white" alt="Live Demo"/></a>
-      <a href="https://github.com/harshded/PMPML-Smart-Fleet-Analytics"><img src="https://img.shields.io/badge/Source-0B1221?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI">
-        <img src="https://raw.githubusercontent.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI/main/assets/00_penetration_dashboard.png" alt="Enterprise Telecom BI and Custom Visuals Preview" width="100%" />
-      </a>
-      <br/><br/>
-      <strong>Enterprise Telecom BI &amp; Power BI Custom Visuals</strong><br/>
-      <sub>Star-schema telecom penetration dashboard redesign + <strong>3 standalone TypeScript &amp; D3.js v7</strong> custom visuals.</sub><br/><br/>
-      <a href="https://harshded.github.io/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="https://img.shields.io/badge/Showcase-1D4ED8?style=flat-square&logo=githubpages&logoColor=white" alt="Live Showcase"/></a>
-      <a href="https://github.com/harshded/PowerBI-Custom-Visuals-and-Telecom-BI"><img src="https://img.shields.io/badge/Source-0B1221?style=flat-square&logo=github&logoColor=white" alt="Repo"/></a>
-    </td>
-  </tr>
-</table>
-
-<img width="100%" src="./assets/divider.svg" alt="" />
-
-<br/>
-
-## 🗂️ Interactive Project Directory (14 Live Projects)
-
-<details open>
+<details>
 <summary><strong>💹 Financial Analytics &amp; Wealth Operations (4)</strong></summary>
 <br/>
 
@@ -116,7 +66,7 @@ Click any visual preview to open the live browser app or inspect the underlying 
 
 </details>
 
-<details open>
+<details>
 <summary><strong>☁️ Cloud Data Engineering &amp; Business Intelligence (3)</strong></summary>
 <br/>
 
@@ -153,34 +103,8 @@ Click any visual preview to open the live browser app or inspect the underlying 
 
 </details>
 
-<img width="100%" src="./assets/divider.svg" alt="" />
-
-<br/>
-
-## 🧰 Architecture &amp; Tech Stack
-
-<div align="center">
-  <img width="100%" src="./assets/tech-stack-bento.svg" alt="Tools and Technologies Bento Matrix — BI & Spreadsheets, Quant & ML, Cloud & Engineering" />
-</div>
-
-<img width="100%" src="./assets/divider.svg" alt="" />
-
-<br/>
-
-<div align="center">
-
-### 🤝 Let's Connect
-
-Open to **Business Analyst, Data Analyst, BI Developer, and Financial Analytics** opportunities.
+</details>
 
 <p align="center">
-  <a href="https://harshded.github.io/Harshad-Portfolio/"><img src="https://img.shields.io/badge/Explore_Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/harshad-malgonde"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:harshad.malgonde@gmail.com"><img src="https://img.shields.io/badge/Send_Email-0B1221?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <img src="assets/footer.svg" width="100%" alt="Open to analyst and BI roles">
 </p>
-
-<br/>
-
-<img width="100%" src="./assets/footer-banner.svg" alt="Harshad Malgonde closing banner" />
-
-</div>
