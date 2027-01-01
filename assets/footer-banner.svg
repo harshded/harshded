@@ -1,25 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Decorative wave footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 68" width="1200" height="68" role="img" aria-label="Harshad Malgonde closing banner">
   <defs>
-    <linearGradient id="footerBg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0EA5E9" />
-      <stop offset="50%" stop-color="#0E4A6B" />
-      <stop offset="100%" stop-color="#0B1220" />
+    <linearGradient id="fBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#060A13" />
+      <stop offset="50%" stop-color="#0B1324" />
+      <stop offset="100%" stop-color="#060A13" />
     </linearGradient>
-    <clipPath id="footerClip">
-      <rect x="0" y="0" width="1200" height="72" rx="12" ry="12" />
+    <linearGradient id="fWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#22D3EE" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.35" />
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="1200" height="68" rx="14" />
     </clipPath>
     <style>
-      .wave-f {
-        animation: driftFooter 8s ease-in-out infinite alternate;
-      }
-      @keyframes driftFooter {
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .drift { animation: waveDrift 8s ease-in-out infinite alternate; }
+      @keyframes waveDrift {
         from { transform: translateX(0px); }
-        to { transform: translateX(-35px); }
+        to { transform: translateX(-30px); }
       }
     </style>
   </defs>
-  <g clip-path="url(#footerClip)">
-    <rect width="1200" height="72" fill="url(#footerBg)" />
-    <path class="wave-f" d="M-40,26 C200,62 420,4 700,36 C930,62 1100,12 1260,34 L1260,0 L-40,0 Z" fill="#FFFFFF" fill-opacity="0.12" />
+  <g clip-path="url(#fClip)">
+    <rect width="1200" height="68" fill="url(#fBg)" />
+    <rect x="0.75" y="0.75" width="1198.5" height="66.5" rx="13.5" fill="none" stroke="#1E293B" stroke-width="1.5" />
+    <path class="drift" d="M-40,46 C180,18 400,64 640,34 C880,6 1060,54 1260,28" fill="none" stroke="url(#fWave)" stroke-width="2" />
+    <text x="600" y="39" text-anchor="middle" class="mono" font-size="12.5" fill="#94A3B8" letter-spacing="0.8">
+      HARSHAD MALGONDE · TURNING DATA INTO DECISION-READY PRODUCTS · PUNE, INDIA
+    </text>
   </g>
 </svg>
